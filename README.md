@@ -6,7 +6,7 @@
 
 <br/>
 
-<a href="https://ravinduwanasinghe0524.github.io/"><img src="https://img.shields.io/badge/Portfolio-0077CC?style=for-the-badge&amp;logo=firefox-browser&amp;logoColor=white" alt="Portfolio" /></a>
+<a href="https://ravinduwanasinghe.me/"><img src="https://img.shields.io/badge/Portfolio-0077CC?style=for-the-badge&amp;logo=firefox-browser&amp;logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/ravindu-wanasinghe/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/RavinduWanasinghe0524"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
 
